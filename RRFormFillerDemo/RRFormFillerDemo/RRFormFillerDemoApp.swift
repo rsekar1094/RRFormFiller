@@ -11,7 +11,7 @@ import SwiftUI
 struct RRFormFillerDemoApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainNavigationView()
         }
     }
 }

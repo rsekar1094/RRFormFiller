@@ -12,7 +12,6 @@ import AVFoundation
 // MARK: - Speech Recognition Service
 
 /// Service for handling speech recognition functionality
-@available(iOS 15.0, *)
 public final class SpeechRecognitionService: ObservableObject {
     
     // MARK: - Published Properties

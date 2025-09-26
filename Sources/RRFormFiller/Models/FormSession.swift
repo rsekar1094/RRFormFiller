@@ -1,5 +1,5 @@
 //
-//  Models.swift
+//  FormSession.swift
 //  RRFormFiller
 //
 //  Created by Rajasekhar on 26/09/25.
@@ -7,27 +7,7 @@
 
 import Foundation
 
-// MARK: - Data Models
-
-/// Represents a single question in the form
-public struct Question: Identifiable, Codable, Equatable, Sendable {
-    public let id: UUID
-    public let questionText: String
-    public let keyword: String
-    public var answer: String?
-    
-    public init(id: UUID = UUID(), questionText: String, keyword: String, answer: String? = nil) {
-        self.id = id
-        self.questionText = questionText
-        self.keyword = keyword
-        self.answer = answer
-    }
-    
-    /// Returns true if this question has been answered
-    public var isAnswered: Bool {
-        return answer != nil && !answer!.isEmpty
-    }
-}
+// MARK: - Form Session Model
 
 /// Represents the current state of a form filling session
 public struct FormSession: Codable {
