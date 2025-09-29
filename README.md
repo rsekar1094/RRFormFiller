@@ -28,7 +28,7 @@ Add RRFormFiller to your Xcode project using Swift Package Manager:
 1. In Xcode, go to **File** → **Add Package Dependencies**
 2. Enter the repository URL:
    ```
-   https://github.com/yourusername/RRFormFiller.git
+   https://github.com/rsekar1094/RRFormFiller
    ```
 3. Select the version you want to use
 4. Click **Add Package**
@@ -37,7 +37,7 @@ Add RRFormFiller to your Xcode project using Swift Package Manager:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/RRFormFiller.git
+   git clone https://github.com/rsekar1094/RRFormFiller
    ```
 2. Drag the `RRFormFiller` folder into your Xcode project
 3. Make sure to add it to your target
