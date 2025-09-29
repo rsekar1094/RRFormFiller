@@ -12,6 +12,8 @@ A powerful iOS Swift Package that enables intelligent form filling using voice i
 - 🎯 **Flexible Question Types**: Support for various question formats and answer notes
 - ⚡ **Performance Optimized**: Efficient processing with minimal battery impact
 
+<img width="458" height="1001" alt="Screenshot 2025-09-29 at 11 04 44 AM" src="https://github.com/user-attachments/assets/adcdf0c8-4910-48a3-9f5a-5712bdbf9b18" /><img width="603" height="1311" alt="Screenshot 2025-09-29 at 11 03 32 AM" src="https://github.com/user-attachments/assets/9f808456-4f1b-4afe-a8c8-ecb101a5e7ee" /><img width="603" height="1311" alt="Screenshot 2025-09-29 at 11 03 49 AM" src="https://github.com/user-attachments/assets/57cc8ede-17ab-470c-9f0c-3fb06d4af828" />
+
 ## Requirements
 
 - iOS 15.0+
